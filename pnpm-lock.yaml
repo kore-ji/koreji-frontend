@@ -187,8 +187,8 @@ importers:
         specifier: 9.2.2
         version: 9.2.2(expo@58.0.17)(react-native@0.86.2(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
       '@react-navigation/bottom-tabs':
-        specifier: ^7.20.0
-        version: 7.20.0(d5f45d42da034ae6128b06b5ab5bdf60)
+        specifier: ^7.21.0
+        version: 7.21.0(d5f45d42da034ae6128b06b5ab5bdf60)
       '@react-navigation/elements':
         specifier: ^2.9.45
         version: 2.9.45(3e3b599bc363badaee759043ed7eaa55)
@@ -1484,10 +1484,10 @@ packages:
       '@types/react':
         optional: true
 
-  '@react-navigation/bottom-tabs@7.20.0':
-    resolution: {integrity: sha512-5T+bmk9xzbRXA3XBvMf4O3UjVO8DzKwYsJczUX0QzC1EDNW3RMTN7Tbg2o+pY7ziK6uGX46RoxX+fXrnU05RYA==}
+  '@react-navigation/bottom-tabs@7.21.0':
+    resolution: {integrity: sha512-G3P88TPiHw9rxGhstwdeVgaBj3YQl8emiF8zLgyfXOF2AIk31myIrtDQeu2Mg5Ad7YWMs4W8zkXuD78xChlTHQ==}
     peerDependencies:
-      '@react-navigation/native': ^7.5.0
+      '@react-navigation/native': ^7.5.1
       react: '>= 18.2.0'
       react-native: '*'
       react-native-safe-area-context: '>= 4.0.0'
@@ -5920,7 +5920,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.0
 
-  '@react-navigation/bottom-tabs@7.20.0(d5f45d42da034ae6128b06b5ab5bdf60)':
+  '@react-navigation/bottom-tabs@7.21.0(d5f45d42da034ae6128b06b5ab5bdf60)':
     dependencies:
       '@react-navigation/elements': 2.9.45(3e3b599bc363badaee759043ed7eaa55)
       '@react-navigation/native': 7.5.1(react-native@0.86.2(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
