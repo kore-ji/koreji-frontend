@@ -24,7 +24,7 @@
     "@react-navigation/bottom-tabs": "^7.21.0",
     "@react-navigation/elements": "^2.9.45",
     "@react-navigation/native": "^7.5.1",
-    "expo": "~58.0.17",
+    "expo": "~58.1.2",
     "expo-constants": "~57.0.22",
     "expo-font": "~58.0.12",
     "expo-haptics": "~58.0.8",
