@@ -22,7 +22,7 @@
     "@expo/vector-icons": "^15.1.1",
     "@react-native-community/datetimepicker": "9.2.2",
     "@react-navigation/bottom-tabs": "^7.21.0",
-    "@react-navigation/elements": "^2.9.45",
+    "@react-navigation/elements": "^2.9.49",
     "@react-navigation/native": "^7.5.5",
     "expo": "~58.1.2",
     "expo-constants": "~57.0.25",
