@@ -190,8 +190,8 @@ importers:
         specifier: ^7.21.0
         version: 7.21.0(0a9d3536a1dd76465c5bf5e6515f4a90)
       '@react-navigation/elements':
-        specifier: ^2.9.45
-        version: 2.9.45(437ed4d719db8d5fd4dd3be51a9a0ffa)
+        specifier: ^2.9.49
+        version: 2.9.49(437ed4d719db8d5fd4dd3be51a9a0ffa)
       '@react-navigation/native':
         specifier: ^7.5.5
         version: 7.5.5(react-native@0.86.2(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
@@ -1524,11 +1524,11 @@ packages:
     peerDependencies:
       react: '>= 18.2.0'
 
-  '@react-navigation/elements@2.9.45':
-    resolution: {integrity: sha512-r64qCgjA6asQo4Zlv2lAl68ARkfPbV+BNRm3n9JlMoFr4Ma2A+92Z+sWT1coJRoSXkAwVNb70+LjpM6fo6/D4A==}
+  '@react-navigation/elements@2.9.49':
+    resolution: {integrity: sha512-8oBX4NFdTTN6hpJ4zep45aEuTMXX/qDn7W2qphSA6yKzlWTSwiragfJ4mEtctonuK9lZZTT2E83h+bhdfqR1oA==}
     peerDependencies:
       '@react-native-masked-view/masked-view': '>= 0.2.0'
-      '@react-navigation/native': ^7.5.1
+      '@react-navigation/native': ^7.5.5
       react: '>= 18.2.0'
       react-native: '*'
       react-native-safe-area-context: '>= 4.0.0'
@@ -4332,11 +4332,6 @@ packages:
       '@types/react':
         optional: true
 
-  use-sync-external-store@1.7.0:
-    resolution: {integrity: sha512-6L+EeigHMQhdaIPNIFUKwfWJSwWFQ8gJbJ2DLOs5sDIegTwR9fRxvnM3uciHKjIZhFz+KAv2emhWMRvDmMcY8A==}
-    peerDependencies:
-      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-
   utils-merge@1.0.1:
     resolution: {integrity: sha512-pMZTvIkT1d+TFGvDOqodOclx0QWkkgi6Tdoa8gC8ffGAAqz9pzPTZWAybbsHHoED/ztMtkv/VoYTYyShUn81hA==}
     engines: {node: '>= 0.4.0'}
@@ -6026,7 +6021,7 @@ snapshots:
 
   '@react-navigation/bottom-tabs@7.21.0(0a9d3536a1dd76465c5bf5e6515f4a90)':
     dependencies:
-      '@react-navigation/elements': 2.9.45(437ed4d719db8d5fd4dd3be51a9a0ffa)
+      '@react-navigation/elements': 2.9.49(437ed4d719db8d5fd4dd3be51a9a0ffa)
       '@react-navigation/native': 7.5.5(react-native@0.86.2(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       color: 4.2.3
       react: 19.3.1
@@ -6046,7 +6041,7 @@ snapshots:
       react-is: 19.3.1
       use-latest-callback: 0.2.6(react@19.3.1)
 
-  '@react-navigation/elements@2.9.45(437ed4d719db8d5fd4dd3be51a9a0ffa)':
+  '@react-navigation/elements@2.9.49(437ed4d719db8d5fd4dd3be51a9a0ffa)':
     dependencies:
       '@react-navigation/native': 7.5.5(react-native@0.86.2(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       color: 4.2.3
@@ -6054,7 +6049,6 @@ snapshots:
       react-native: 0.86.2(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1)
       react-native-safe-area-context: 5.11.1(react-native@0.86.2(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       use-latest-callback: 0.2.6(react@19.3.1)
-      use-sync-external-store: 1.7.0(react@19.3.1)
     optionalDependencies:
       '@react-native-masked-view/masked-view': 0.3.2(react-native@0.86.2(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
 
@@ -9532,10 +9526,6 @@ snapshots:
       tslib: 2.8.1
     optionalDependencies:
       '@types/react': 19.3.4
-
-  use-sync-external-store@1.7.0(react@19.3.1):
-    dependencies:
-      react: 19.3.1
 
   utils-merge@1.0.1: {}
 
